@@ -1,0 +1,34 @@
+apiVersion: v1
+entries:
+  raw:
+  - annotations:
+      artifacthub.io/changes: |
+        - "[Changed]: Bump Dependency library to 3.0.0-rc.3"
+      artifacthub.io/containsSecurityUpdates: "false"
+      artifacthub.io/prerelease: "false"
+    apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-12-18T13:39:13.747689194Z"
+    dependencies:
+    - name: library
+      repository: https://buttahtoast.github.io/helm-charts/
+      version: 3.0.0-rc.3
+    description: Render raw kubernetes manifests managed by a helm release
+    digest: ee5600177e5a9b216117a8578b3fbc4b43411fe734d982828c74ae81b28c8410
+    home: https://github.com/bedag/helm-charts/tree/master/charts/raw
+    icon: https://www.bedag.ch/wGlobal/wGlobal/layout/images/logo.svg
+    keywords:
+    - raw
+    - templates
+    - resources
+    maintainers:
+    - email: sre@bedag.ch
+      name: SRE
+    name: raw
+    sources:
+    - https://github.com/bedag/helm-charts/tree/master/charts/raw
+    type: application
+    urls:
+    - https://github.com/OddyEU/helm-raw/releases/download/raw-2.0.2/raw-2.0.2.tgz
+    version: 2.0.2
+generated: "2026-12-18T13:39:13.747695103Z"
