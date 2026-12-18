@@ -1,0 +1,10 @@
+helm-raw
+Copyright Bedag Informatik AG
+
+This repository contains an unmodified copy of the "raw" Helm chart from
+https://github.com/bedag/helm-charts/tree/master/charts/raw
+(commit d0ea02ba9710c5d6bd2bea8eac1991e256b9525a), by Bedag Informatik AG,
+licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Oddy (OddyEU) republishes it as a Helm chart repository at
+https://oddyeu.github.io/helm-raw. The chart itself is not changed.
